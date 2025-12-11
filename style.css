@@ -1,0 +1,65 @@
+/* Reset and basic setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Your-Chosen-Font', sans-serif;
+    line-height: 1.6;
+    background-image: url("./Assets/background-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Main container - center everything */
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.post-content {
+    text-align: center;
+    max-width: 600px;
+}
+
+/* Typography */
+.main-heading {
+    font-family: 'ff', serif;
+    font-size: 4rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+    color: rgb(247, 191, 26);
+    text-shadow: 10px 9px 6px rgba(0, 0, 0, 0.8);
+}
+
+.post-image {
+    max-width: 70%;
+    border: 4px solid greenyellow;
+    margin: 1.5rem 0;
+    border-radius: 190px;
+    box-shadow: 20px 20px 17px rgba(0, 0, 0, 0.8);
+}
+
+.quote {
+    font-size: 4rem;
+    font-style: italic;
+    margin: 1.5rem 0;
+    color: rgb(20, 6, 35);
+    text-shadow: 10px 9px 6px rgba(0, 0, 0, 0.25);
+}
+
+.attribution {
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+    margin-top: 1rem;
+    text-shadow: 10px 9px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Add your additional styles here */
